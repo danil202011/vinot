@@ -1,0 +1,45 @@
+{
+  "model": "vinot",
+  "version": "trH8_ns3",
+  "vqvae": {
+    "width": 256,
+    "n_blocks": 4,
+    "k": 1224,
+    "c_levels": 21,
+    "onset_probe": true,
+    "p_rate": 10,
+    "p_levels": 1,
+    "k2": 384
+  },
+  "transcriber": {
+    "in_dim": 39
+  },
+  "input_stats": {
+    "vqt_mu": -7.629087924957275,
+    "vqt_sd": 1.7333004474639893,
+    "mel_mu": -7.635946750640869,
+    "mel_sd": 3.444267511367798
+  },
+  "decode": {
+    "th_on": 0.9,
+    "th_fr": 0.7,
+    "th_off": 0.8,
+    "nms": 3,
+    "t_mode": "parabola",
+    "frame_edge": false
+  },
+  "decode_bot": {
+    "th_on": 0.8,
+    "th_fr": 0.7,
+    "th_off": 0.8,
+    "nms": 5,
+    "t_mode": "parabola",
+    "frame_edge": false
+  },
+  "octave": {
+    "ratio": 1.2,
+    "tol": 0.05,
+    "overlap": 0.8
+  },
+  "loudness_dbfs": -26.0
+}

@@ -1,0 +1,10 @@
+torch>=2.1
+numpy
+librosa
+safetensors
+pretty_midi
+huggingface_hub
+# for sheet music (--sheet)
+music21
+verovio
+pymupdf
